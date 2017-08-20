@@ -1,6 +1,6 @@
 InstantUssd configuration should all be accessible from `instant_ussd` key.
 
-## Top Level Keys
+## Top-level Keys
 
 ```php
 /* iussd.config.php */
@@ -29,3 +29,36 @@ return [
 ];
 ```
 Refer to [iussd.config.php](https://github.com/davidbwire/instant-ussd-app/blob/master/config/iussd.config.php) for the available config options under each the top-level key.
+
+#### ussd_menus key
+```php
+
+use Bitmarshals\InstantUssd\UssdMenuConfig;
+
+$ussdMenus = [
+    // it's an array of menu_id's representing a USSD screen
+    // home_instant_ussd below is referred to as a menu_id
+    "home_instant_ussd" => [
+        "title" => "Welcome to InstantUssd", // optional string
+        "body" => "", // optional string
+        "footer" => "Questions? Call +254712***559", // optional string
+        "valid_keys" => [1], // optional array of ints and/or strings, default []
+        "error_message" => "", // optional string
+        "is_skippable" => false, // optional boolean, default false
+        "menu_items_ranking_type" => UssdMenuConfig::RANKING_TYPE_PREDETERMINED, // optional string
+        "loopset_name" => "", // optional string
+        "target_loopset" => "", // optional string
+        "is_loop_end" => false, // optional boolean, default false
+        "loop_start" => "", // optional string
+        // menu_items - optional array of arrays, default []
+        "menu_items" => [
+            [
+                // empty next_screen will force an exit
+                "next_screen" => "_exit_", // optional string, default _exit_
+                "description" => "Register", // optional string
+                "is_reset_previous_position" => false // optional boolean, default false
+            ]
+        ]
+    ]
+];
+```
