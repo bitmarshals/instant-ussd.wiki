@@ -14,4 +14,4 @@ InstantUssd is a USSD development package meant to provide you, the developer, w
 optional screens, looping set of screens,  jumping from screen to screen and 
 resuming timed-out USSD sessions
 
-[INSTALLATION &rrrr;](https://github.com/davidbwire/instant-ussd/wiki/Installation)
+[INSTALLATION &rarr;](https://github.com/davidbwire/instant-ussd/wiki/Installation)
