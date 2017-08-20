@@ -1,5 +1,7 @@
 InstantUssd configuration should all be accessible from `instant_ussd` key.
 
+## Top Level Keys
+
 ```php
 /* iussd.config.php */
 
