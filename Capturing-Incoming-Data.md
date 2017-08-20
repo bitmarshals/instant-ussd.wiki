@@ -82,10 +82,13 @@ class HomeInstantUssd extends UssdEventListener {
 
     public function captureIncomingData() {
 
-        $latesResponse = $this->latestResponse;
+        $latestResponse = $this->latestResponse;
+        // save to db; etc
+        return;
     }
 
 }
+
 ```
 
 
