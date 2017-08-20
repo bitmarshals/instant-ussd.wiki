@@ -91,10 +91,6 @@ Optional. It's a quick way to indicate that a screen is optional and thus should
 
 Optional. It's currently not used.
 
-#### Looping Keys `loopset_name`, `target_loopset`, `is_loop_end` and `loop_start`
-
-See [Looping Menus](https://github.com/davidbwire/instant-ussd/wiki/Looping-Menus)
-
 #### `menu_items`
 
 It's an array representing the different menu items.
@@ -103,3 +99,7 @@ It's an array representing the different menu items.
 - `description` Optional. It's the text that's displayed against a given key
 - `is_reset_previous_position` Optional, default _false_. Indicates whether `next_screen` had already been served before.
 
+
+#### Looping Keys `loopset_name`, `target_loopset`, `is_loop_end` and `loop_start`
+
+See [Looping Menus](https://github.com/davidbwire/instant-ussd/wiki/Looping-Menus)
