@@ -47,7 +47,7 @@ $ussdMenus = [
         "title" => "Welcome to InstantUssd", // optional string
         "body" => "", // optional string
         "footer" => "Questions? Call +254712***559", // optional string
-        "valid_keys" => [1], // optional array of ints and/or strings, default []
+        "valid_keys" => [1], // optional array of ints, default []
         "error_message" => "", // optional string
         "is_skippable" => false, // optional boolean, default false
         "menu_items_ranking_type" => UssdMenuConfig::RANKING_TYPE_PREDETERMINED, // optional string
@@ -67,6 +67,29 @@ $ussdMenus = [
     ]
 ];
 ```
-##### menu_id
+#### `menu_id`
 
-`menu_id` MUST be provided and SHOULD be **unique**. 
+It MUST be provided and SHOULD be **unique**. 
+
+#### `title`, `body`, `footer`
+
+Optional. Used to generate menu title, menu body and menu footer respectively. You SHOULD provide at least one.
+
+#### `valid_keys`
+
+Optional. It's an array of ints that you expect the user to send back as a response.
+
+#### `error_message`
+
+Optional. It's an error message that should be sent to the user in case s/he sends in an invalid response
+
+#### `is_skippable`
+
+Optional. It's a quick way to indicate that a screen is optional and thus should be skipped.
+
+#### `menu_items_ranking_type`
+
+Optional. It's currently not used.
+
+
+
