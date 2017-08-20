@@ -5,6 +5,12 @@ To install this package you will need:
 You must then modify your `composer.json` file and run `composer update` to include the latest version of the package in your project.
 
 ```json
+"repositories": [
+        {
+            "type": "vcs",
+            "url": "ssh://git@bitbucket.org/davidbwire/instant-ussd.git"
+        }
+    ],
 "require": {
     "bitmarshals/instant-ussd": "dev-master"
 }
