@@ -1,7 +1,7 @@
 
 #### What are looping menus?
 
-Looping menus are ussd screens that should be _shown severally_ depending on a `condition`. Let's assume we have a USSD flow that goes through these steps :- 
+Looping menus are USSD screens that should be _shown severally_ depending on a `condition`. Let's assume we have a USSD flow that goes through these steps :- 
 
 1. [SCREEN 1] Select _Register Clients_ Option
 1. [SCREEN 2] _How many clients would you like to register?_ (Enter a value between 1 and 5)
