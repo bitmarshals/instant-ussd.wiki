@@ -48,7 +48,7 @@ class UssdEventManager extends InstantUssdEventManager {
             return call_user_func([$listener, "onTrigger"], $continueUssdHops, $appendNavigationText);
         };
         // REGISTER - SELF
-        $this->attach("Bitmarshals\InstantUssd", 'iussd.register.self', $defaultListener);
+        $this->attach("Bitmarshals\InstantUssd", 'your_menu_id', $defaultListener);
     }
 
 }
