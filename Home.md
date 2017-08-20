@@ -14,4 +14,12 @@ InstantUssd is a USSD development package meant to provide you, the developer, w
 optional screens, looping set of screens,  jumping from screen to screen and 
 resuming timed-out USSD sessions
 
+## Contents
+1. [Installation](https://github.com/davidbwire/instant-ussd/wiki/Installation)
+1. [Configuration](https://github.com/davidbwire/instant-ussd/wiki/Configuration)
+1. [Capturing Incoming Data](https://github.com/davidbwire/instant-ussd/wiki/Capturing-Incoming-Data)
+1. [Looping Menus](https://github.com/davidbwire/instant-ussd/wiki/Looping-Menus)
+1. [Capturing Incoming Data](https://github.com/davidbwire/instant-ussd/wiki/Capturing-Incoming-Data)
+
+
 [Installation &rArr;](https://github.com/davidbwire/instant-ussd/wiki/Installation)
