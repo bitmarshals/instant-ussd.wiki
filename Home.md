@@ -1,0 +1,1 @@
+InstantUssd is a USSD development package meant to provide you, the developer, with a set of tools to help you easily and quickly build your own USSD applications.
