@@ -15,8 +15,8 @@ return [
         ],
 
         // Pointer to UssdEventManager that aggregates all USSD event listeners.
-        // You'll have to replace it's value with your custom UssdEventManager class
-        // that extends Bitmarshals\InstantUssd\UssdEventManager
+        // You'll have to replace it's value with your custom UssdEventManager
+        // class that extends Bitmarshals\InstantUssd\UssdEventManager
         "ussd_event_manager" => InstantUssd\UssdEventManager::class,
 
         "service_manager" => [
