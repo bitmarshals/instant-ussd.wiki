@@ -95,4 +95,11 @@ Optional. It's currently not used.
 
 See [Looping Menus](https://github.com/davidbwire/instant-ussd/wiki/Looping-Menus)
 
+#### `menu_items`
+
+It's an array representing the different menu items and the screens they point to.
+
+- `next_screen` Optional, default `_exit_`. Indicates the screen to display if the user selects this option
+- `description` Optional. It's the text that's displayed against a given key
+- `is_reset_previous_position` Optional, default false. Indicates whether `next_screen` had already been served before.
 
