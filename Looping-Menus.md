@@ -72,6 +72,8 @@ Boolean, default `false`. It is a status key that indicates whether the current 
 
 MUST be provided if `is_loop_end == true`. It points back to the first menu within its looping set.
 
+[&lArr; Configuration](https://github.com/davidbwire/instant-ussd/wiki/Configuration) | [Capturing Incoming Data &rArr;](https://github.com/davidbwire/instant-ussd/wiki/Capturing-Incoming-Data)
+
 
 
 
