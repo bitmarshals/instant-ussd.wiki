@@ -26,11 +26,11 @@ $ussdMenus = [
         "title" => "How many clients would you like to register?",
         "body" => "(Enter a value between 1 and 5)",
         "valid_keys" => range(1, 5),
-        // BEGIN LOOPING KEY
+        // --- BEGIN LOOPING KEY
         // target_loopset sets the number of loops required for register_client
         // loopset
         "target_loopset" => "register_client",
-        // END LOOPING KEY
+        // --- END LOOPING KEY
         "menu_items" => [
             [
                 "next_screen" => "screen_three"
@@ -39,14 +39,14 @@ $ussdMenus = [
     ],
     "screen_three" => [
         "title" => "Enter Client's First Name and Last Name",
-        // BEGIN LOOPING KEYS
+        // --- BEGIN LOOPING KEYS
         "loopset_name" => "register_client",
         // is_loop_end - indicates it's the last screen of a given loopset
         "is_loop_end" => true,
         // loop_start - may point to itself or to a previous menu_id in history with the
         // same loopset_name
         "loop_start" => "screen_three",
-        // END LO0PING KEYS
+        // --- END LO0PING KEYS
         "menu_items" => [
             [
                 // it will automatically exit
