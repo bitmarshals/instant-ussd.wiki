@@ -56,3 +56,25 @@ $ussdMenus = [
     ]
 ];
 ```
+#### `target_loopset`
+
+String. It points to a looping set of menus. This screen will be used to set the number of loops that will have to be 
+completed by the loopset referenced. 
+
+#### `loopset_name`
+
+String. It's a unique name given to a looping set of menus.
+
+### `is_loop_end`
+
+Boolean, default `false`. It a status key that indicates whether the current screen is the last one within a looping set indicated by `loopset_name`
+
+### `loop_start`
+
+MUST be provided if `is_loop_end == true`. It points back to the first menu within the looping set.
+
+
+
+
+
+
