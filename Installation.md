@@ -23,4 +23,4 @@ composer require bitmarshals/instant-ussd:dev-master
 ```
 Once the package is installed the next step is dependant on which framework you're using. We recommend following [InstantUssd App](https://github.com/davidbwire/instant-ussd-app) file structure.
 
-[&lArr HOME](https://github.com/davidbwire/instant-ussd/wiki) | [CONFIGURATION &rArr](https://github.com/davidbwire/instant-ussd/wiki/Configuration)
+[&lArr; HOME](https://github.com/davidbwire/instant-ussd/wiki) | [CONFIGURATION &rArr;](https://github.com/davidbwire/instant-ussd/wiki/Configuration)
