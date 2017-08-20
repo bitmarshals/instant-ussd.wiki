@@ -67,7 +67,7 @@ $ussdMenus = [
     ]
 ];
 ```
-#### menu_id
+### `menu_id`
 
 It MUST be provided and SHOULD be **unique**. 
 
