@@ -91,5 +91,8 @@ Optional. It's a quick way to indicate that a screen is optional and thus should
 
 Optional. It's currently not used.
 
+#### Looping Keys `loopset_name`, `target_loopset`, `is_loop_end` and `loop_start`
+
+See [Looping Menus](https://github.com/davidbwire/instant-ussd/wiki/Looping-Menus)
 
 
