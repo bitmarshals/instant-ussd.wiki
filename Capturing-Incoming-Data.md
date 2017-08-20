@@ -62,8 +62,30 @@ class UssdEventManager extends InstantUssdEventManager {
 
 }
 ```
+### UssdEventListener
+
+You'll extend `Bitmarshals\InstantUssd\Listeners\UssdEventListener` class to build custom UssdEventListeners. You'll have to override `Bitmarshals\InstantUssd\Listeners\UssdEventListener::captureIncomingData` in order to process incoming data.
+
+```php
 
 
+namespace InstantUssd\Listeners;
 
+use Bitmarshals\InstantUssd\Listeners\UssdEventListener;
+
+/**
+ * Description of HomeInstantUssd
+ *
+ * @author David Bwire
+ */
+class HomeInstantUssd extends UssdEventListener {
+
+    public function captureIncomingData() {
+
+        $latesResponse = $this->latestResponse;
+    }
+
+}
+```
 
 
