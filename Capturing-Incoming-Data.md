@@ -55,6 +55,8 @@ class UssdEventManager extends InstantUssdEventManager {
 ```
 ### UssdEventListener
 
+This is where processing of incoming data happens.
+
 You'll extend `Bitmarshals\InstantUssd\Listeners\UssdEventListener` class to build custom UssdEventListeners. You'll have to override `Bitmarshals\InstantUssd\Listeners\UssdEventListener::captureIncomingData` in order to process incoming data.
 
 ```php
