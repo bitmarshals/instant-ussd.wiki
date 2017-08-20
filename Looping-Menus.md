@@ -1,5 +1,5 @@
 
-#### What are looping screens?
+#### What are looping menus?
 
 Looping menus are ussd screens that should be _shown severally_ depending on a `condition`. Let's assume we have a USSD flow that goes through these steps :- 
 
