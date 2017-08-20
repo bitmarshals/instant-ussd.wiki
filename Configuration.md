@@ -73,23 +73,23 @@ It MUST be provided and SHOULD be **unique**.
 
 #### `title`, `body`, `footer`
 
-Optional. Used to generate menu title, menu body and menu footer respectively. You SHOULD provide at least one.
+**Optional**. Used to generate menu title, menu body and menu footer respectively. You SHOULD provide at least one.
 
 #### `valid_keys`
 
-Optional. It's an array of ints that you expect the user to send back as a response.
+**Optional**. It's an array of ints that you expect the user to send back as a response.
 
 #### `error_message`
 
-Optional. It's an error message that should be sent to the user in case s/he sends in an invalid response
+**Optional**. It's an error message that should be sent to the user in case s/he sends in an invalid response
 
 #### `is_skippable`
 
-Optional. It's a quick way to indicate that a screen is optional and thus should be skipped.
+**Optional**. It's a quick way to indicate that a screen is optional and thus should be skipped.
 
 #### `menu_items_ranking_type`
 
-Optional. It's currently not used.
+**Optional**. It's currently not used.
 
 
 
