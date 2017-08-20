@@ -1,6 +1,6 @@
 InstantUssd configuration should all be accessible from `instant_ussd` key.
 
-## Top-level Keys
+### Top-level Keys
 
 ```php
 /* iussd.config.php */
@@ -32,7 +32,7 @@ return [
 > Refer to [iussd.config.php](https://github.com/davidbwire/instant-ussd-app/blob/master/config/iussd.config.php) for the available config options under each the top-level key.
 
 
-## Ussd Menus
+#### Ussd Menus
 
 This is a top-level key that is an array of `menu_id's`. Each `menu_id` is an array defination of a `ussd screen`.
 
