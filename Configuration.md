@@ -99,7 +99,7 @@ See [Looping Menus](https://github.com/davidbwire/instant-ussd/wiki/Looping-Menu
 
 It's an array representing the different menu items.
 
-- `next_screen` Optional, default `_exit_`. Indicates the screen to display if the user selects this option
+- `next_screen` Optional, default __exit__. Indicates the screen to display if the user selects this option
 - `description` Optional. It's the text that's displayed against a given key
-- `is_reset_previous_position` Optional, default false. Indicates whether `next_screen` had already been served before.
+- `is_reset_previous_position` Optional, default _false_. Indicates whether `next_screen` had already been served before.
 
