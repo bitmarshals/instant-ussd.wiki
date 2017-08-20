@@ -11,7 +11,6 @@ UssdEventManager class aggregates all UssdEvent listeners.
 
 ```php
 
-
 namespace InstantUssd;
 
 use InstantUssd\Listeners;
@@ -50,14 +49,6 @@ class UssdEventManager extends InstantUssdEventManager {
         };
         // REGISTER - SELF
         $this->attach("Bitmarshals\InstantUssd", 'iussd.register.self', $defaultListener);
-        // REGISTER - CLIENT [Number of Clients]
-        $this->attach("Bitmarshals\InstantUssd", 'iussd.register.client.count', $defaultListener);
-        // REGISTER - CLIENT
-        $this->attach("Bitmarshals\InstantUssd", 'iussd.register.client', $defaultListener);
-        // MY ACCOUNT
-        $this->attach("Bitmarshals\InstantUssd", 'iussd.my_account', $defaultListener);
-        // EXIT STEP
-        $this->attach("Bitmarshals\InstantUssd", 'iussd.final', $defaultListener);
     }
 
 }
