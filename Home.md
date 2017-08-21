@@ -67,7 +67,35 @@ if ($isGoBackRequest === true) {
                     ->send();
 }
 ```
- 
+### Processing Latest User Response
+
+With the navigation checks complete, we should now handle the most recent user response.
+
+#### Retrieve Last Served Menu and Its Config
+
+`InstantUssd` keeps a history of the screens we've visited during the current session. Let's retrieve the menu we sent to our user and its config settings.
+
+```php
+// get last served menu_id from database
+$lastServedMenuId = $instantUssd->retrieveLastServedMenuId($ussdData);
+// check we got last_served_menu
+if (empty($lastServedMenuId)) {
+    // fallback to home page
+    return $instantUssd->showHomePage($ussdData, 'home_*')
+                    ->send();
+}
+// Get $lastServedMenuConfig. The config will used in validation trigger below
+// Set $ussdData['menu_id'] to know the specific config to retreive
+$ussdData['menu_id']  = $lastServedMenuId;
+$lastServedMenuConfig = $instantUssd->retrieveMenuConfig($ussdData);
+// check we have $lastServedMenuConfig
+if (empty($lastServedMenuConfig)) {
+    // fallback to home page
+    return $instantUssd->showHomePage($ussdData, 'home_*')
+                    ->send();
+}
+```
+
 ## More
 
 1. [Installation](https://github.com/davidbwire/instant-ussd/wiki/Installation)
