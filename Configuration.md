@@ -29,7 +29,7 @@ return [
 ];
 ```
 
-> Refer to [iussd.config.php](https://github.com/bitmarshals/instant-ussd-app/blob/master/config/iussd.config.php) for the available config options under each the top-level key.
+> Refer to [iussd.config.php](https://github.com/davidbwire/instant-ussd-app/blob/master/config/iussd.config.php) for the available config options under each the top-level key.
 
 
 #### Ussd Menus
