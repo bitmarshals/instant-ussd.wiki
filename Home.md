@@ -9,6 +9,8 @@ Instantiate `Bitmarshals\InstantUssd\InstantUssd` passing in `instant_ussd` conf
 ```php
 // Within your Controller
 use Bitmarshals\InstantUssd\InstantUssd;
+use Bitmarshals\InstantUssd\Response;
+use InstantUssd\UssdValidator;
 
 $instantUssdConfig = $config['instant_ussd'];
 $instantUssd       = new InstantUssd($instantUssdConfig, $this);
