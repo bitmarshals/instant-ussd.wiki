@@ -1,12 +1,12 @@
 InstantUssd is a USSD development library meant to provide you with a set of tools to help you easily and quickly build your own USSD applications.
 
 ## Usage
+
+Instantiate `Bitmarshals\InstantUssd\InstantUssd` passing in `instant_ussd` config and your controller instance.
+
 ```php
 
-
 use Bitmarshals\InstantUssd\InstantUssd;
-use Zend\Http\PhpEnvironment\Response;
-use InstantUssd\UssdValidator;
 
 // -- WITHIN your controller
 // Instantiate InstantUssd passing instant_ussd config and 
