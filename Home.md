@@ -4,12 +4,26 @@ InstantUssd is a USSD development library meant to provide you with a set of too
 
 Instantiate `Bitmarshals\InstantUssd\InstantUssd` passing in `instant_ussd` config and your controller instance.
 
+### Initialization
+
 ```php
 use Bitmarshals\InstantUssd\InstantUssd;
 
 $instantUssdConfig = $config['instant_ussd'];
 $instantUssd       = new InstantUssd($instantUssdConfig, $this);
 
+```
+### Ussd Service
+
+Pull out an instance of `UssdService` from `InstantUssd`. This service provides core utilities for parsing and packaging incoming USSD data in a format that `InstantUssd` package understands.
+
+```php
+$ussdParams  = $_POST;
+$ussdText    = $ussdParams['text'];
+
+// package incoming data in a format instant-ussd understands
+$ussdService = $instantUssd->getUssdService($ussdText);
+$ussdData    = $ussdService->packageUssdData($ussdParams);
 ```
 ## More
 
