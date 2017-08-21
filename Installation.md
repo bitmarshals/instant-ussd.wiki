@@ -1,6 +1,4 @@
-To install this package you will need:
-
-- PHP 5.6+
+You will need PHP 5.6+ to install this package.
 
 You must then modify your `composer.json` file and run `composer update` to include the latest version of the package in your project.
 
