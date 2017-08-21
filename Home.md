@@ -14,7 +14,6 @@ $instantUssdConfig = $config['instant_ussd'];
 $instantUssd       = new InstantUssd($instantUssdConfig, $this);
 
 ```
-### Ussd Service
 
 Retrieve an instance of `Bitmarshals\InstantUssd\UssdService` from `InstantUssd`. This service provides utilities for parsing, packaging and handling incoming USSD data.
 
