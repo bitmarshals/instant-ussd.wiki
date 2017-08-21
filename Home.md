@@ -67,7 +67,7 @@ if ($isGoBackRequest === true) {
                     ->send();
 }
 ```
-### Processing Latest User Response
+### Process Latest User Response
 
 With the navigation checks complete, we should now handle the most recent user response.
 
