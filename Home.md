@@ -15,7 +15,7 @@ $instantUssd       = new InstantUssd($instantUssdConfig, $this);
 ```
 ### Ussd Service
 
-Pull out an instance of `UssdService` from `InstantUssd`. This service provides core utilities for parsing and packaging incoming USSD data in a format that `InstantUssd` package understands.
+Retrieve an instance of `Bitmarshals\InstantUssd\UssdService` from `InstantUssd`. This service provides utilities for parsing, packaging and handling incoming USSD data.
 
 ```php
 $ussdParams  = $_POST;
