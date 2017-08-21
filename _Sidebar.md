@@ -3,4 +3,4 @@
 1. [Configuration](https://github.com/bitmarshals/instant-ussd/wiki/Configuration)
 1. [Looping Menus](https://github.com/bitmarshals/instant-ussd/wiki/Looping-Menus)
 1. [Capturing Incoming Data](https://github.com/bitmarshals/instant-ussd/wiki/Capturing-Incoming-Data)
-1. [Sample Application](https://github.com/bitmarshals/instant-ussd-app)
+1. [Sample Application](https://github.com/davidbwire/instant-ussd-app)
