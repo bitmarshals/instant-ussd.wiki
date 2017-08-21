@@ -112,10 +112,12 @@ if (!$isValid) {
 ```php
 // send valid data FOR PROCESSING. Save to db, etc
 // this step should give us a pointer to the next screen
-$nextScreenId = $instantUssd->processIncomingData($lastServedMenuId, $ussdData);
+$nextScreenId = $instantUssd->processIncomingData(
+        $lastServedMenuId, $ussdData);
 if (empty($nextScreenId)) {
     // we couldn't find the next screen
-    return $instantUssd->showError($ussdData, "Error. Next screen could not be found.")
+    return $instantUssd->showError($ussdData, "Error. "
+                            . "Next screen could not be found.")
                     ->send();
 }
 ```
