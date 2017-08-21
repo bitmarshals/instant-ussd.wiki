@@ -2,9 +2,9 @@ InstantUssd is a USSD development library meant to provide you with a set of too
 
 ## Usage
 
-Instantiate `Bitmarshals\InstantUssd\InstantUssd` passing in `instant_ussd` config and your controller instance.
-
 ### Initialization
+
+Instantiate `Bitmarshals\InstantUssd\InstantUssd` passing in `instant_ussd` config and your controller instance.
 
 ```php
 use Bitmarshals\InstantUssd\InstantUssd;
