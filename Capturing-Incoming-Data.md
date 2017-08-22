@@ -84,4 +84,4 @@ class HomeInstantUssd extends UssdEventListener {
 
 ```
 
-[&lArr; Looping Menus](https://github.com/davidbwire/instant-ussd/wiki/Looping-Menus) | [Sample Application &rArr; ](https://github.com/davidbwire/instant-ussd-app)
+[&lArr; Looping Menus](https://github.com/bitmarshals/instant-ussd/wiki/Looping-Menus) | [Sample Application &rArr; ](https://github.com/davidbwire/instant-ussd-app)
