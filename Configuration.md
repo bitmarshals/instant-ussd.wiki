@@ -102,6 +102,6 @@ It's an array representing the different menu items.
 
 #### Looping Keys `loopset_name`, `target_loopset`, `is_loop_end` and `loop_start`
 
-See [Looping Menus](https://github.com/davidbwire/instant-ussd/wiki/Looping-Menus)
+See [Looping Menus](https://github.com/bitmarshals/instant-ussd/wiki/Looping-Menus)
 
-[&lArr; Installation](https://github.com/davidbwire/instant-ussd/wiki/Installation) | [Looping Menus &rArr;](https://github.com/davidbwire/instant-ussd/wiki/Looping-Menus)
+[&lArr; Installation](https://github.com/bitmarshals/instant-ussd/wiki/Installation) | [Looping Menus &rArr;](https://github.com/bitmarshals/instant-ussd/wiki/Looping-Menus)
