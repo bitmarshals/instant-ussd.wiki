@@ -13,6 +13,6 @@ Or you can run the `composer require` command from your terminal.
 ```
 composer require bitmarshals/instant-ussd
 ```
-Once the package is installed the next step is dependant on which framework you're using. We recommend following [InstantUssd App](https://github.com/davidbwire/instant-ussd-app) file structure.
+Once the package is installed the next step is dependant on which framework you're using.
 
 [&lArr; Home](https://github.com/bitmarshals/instant-ussd/wiki) | [Configuration &rArr;](https://github.com/bitmarshals/instant-ussd/wiki/Configuration)
