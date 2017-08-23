@@ -81,7 +81,7 @@ class HomeInstantUssd extends UssdEventListener {
         // menu sending in data
         $lastServedMenu = $this->lastServedMenu;
         // configuration of menu sending in data
-        $menuSendingBackConfig = $this->menuConfig;
+        $menuConfig = $this->menuConfig;
         // entire menu config
         $ussdMenusConfig = $this->ussdMenusConfig;
         // save to db; etc
