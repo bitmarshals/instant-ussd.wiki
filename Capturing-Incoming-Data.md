@@ -61,7 +61,6 @@ You'll extend `Bitmarshals\InstantUssd\Listeners\UssdEventListener` class to bui
 
 ```php
 
-
 namespace InstantUssd\Listeners;
 
 use Bitmarshals\InstantUssd\Listeners\UssdEventListener;
@@ -75,7 +74,16 @@ class HomeInstantUssd extends UssdEventListener {
 
     public function captureIncomingData() {
 
+        // client's phone number
+        $phoneNumber = $this->ussdEvent->getParam('phone_number');
+        // incoming response
         $latestResponse = $this->latestResponse;
+        // menu sending in data
+        $lastServedMenu = $this->lastServedMenu;
+        // configuration of menu sending in data
+        $menuSendingBackConfig = $this->menuConfig;
+        // entire menu config
+        $ussdMenusConfig = $this->ussdMenusConfig;
         // save to db; etc
         return;
     }
